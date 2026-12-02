@@ -1,0 +1,28 @@
+Job Title: Junior Full-Stack Developer (Java & Angular)
+Company: FinEdge Technologies
+Location: Pune, India (Hybrid)
+Experience: 0-1 years (B.Tech / B.E. in Computer Science or related engineering discipline)
+
+About the Role:
+We are seeking an energetic Junior Full-Stack Developer to join our enterprise financial platform team. You will build secure web applications, implement modular backend microservices using Java and Spring Boot, and create clean user interfaces using Angular and TypeScript.
+
+Key Responsibilities:
+- Design and develop RESTful APIs and backend services using Java and Spring Boot framework.
+- Build responsive single-page web applications using Angular, TypeScript, and modern CSS.
+- Implement secure authentication and role-based access control using JWT tokens.
+- Design, query, and optimize relational databases using MySQL.
+- Integrate frontend client modules with backend REST endpoints for order tracking and inventory management.
+- Participate in agile sprints, write clean unit tests, and maintain modular code architecture.
+
+Required Qualifications:
+- Bachelor's degree in Computer Science, Computer Engineering, or related technical field.
+- Strong foundational understanding of Object-Oriented Programming (OOP) and Data Structures & Algorithms.
+- Proficient in Java, JavaScript, and TypeScript.
+- Hands-on experience developing projects using Spring Boot and Angular.
+- Good working knowledge of relational databases, specifically MySQL.
+- Experience with Git version control and RESTful web services.
+
+Good to Have:
+- Familiarity with containerization using Docker.
+- Basic understanding of cloud deployment and CI/CD pipelines.
+- Knowledge of state management in Angular or microservices communication.

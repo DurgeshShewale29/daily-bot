@@ -1,0 +1,90 @@
+{
+  "contact": {
+    "name": "Jane Doe",
+    "email": "jane.doe@example.com",
+    "phone": "+91 98765 43210",
+    "location": "Bengaluru, India",
+    "linkedin": "https://linkedin.com/in/janedoe",
+    "github": "https://github.com/janedoe",
+    "portfolio": "https://janedoe.dev"
+  },
+  "education": [
+    {
+      "institution": "National Institute of Technology",
+      "degree": "Bachelor of Technology",
+      "field_of_study": "Computer Science and Engineering",
+      "start_date": "2021",
+      "end_date": "2025",
+      "gpa": "8.8/10.0"
+    }
+  ],
+  "skills": {
+    "languages": ["Python", "JavaScript", "TypeScript", "SQL", "C++"],
+    "frameworks_and_libraries": ["FastAPI", "React", "Node.js", "Express", "Tailwind CSS"],
+    "databases": ["PostgreSQL", "MongoDB", "Redis", "SQLite"],
+    "developer_tools_and_devops": ["Git", "Docker", "Linux", "GitHub Actions", "Postman"],
+    "core_competencies": ["Data Structures and Algorithms", "Object-Oriented Programming", "REST APIs", "System Design"]
+  },
+  "experience": [
+    {
+      "company": "TechCorp Solutions",
+      "role": "Software Engineering Intern",
+      "location": "Bengaluru, India",
+      "start_date": "May 2024",
+      "end_date": "July 2024",
+      "bullets": [
+        "Built 6 asynchronous REST endpoints using FastAPI and PostgreSQL, serving 1200 daily user requests with sub-100ms response latency.",
+        "Refactored database query layer using SQLAlchemy indexes, reducing query execution time by 35% on analytics dashboards.",
+        "Implemented automated CI/CD pipeline using GitHub Actions with 42 unit tests, cutting deployment verification time from 20 minutes to 4 minutes."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Distributed Task Scheduler",
+      "role": "Lead Developer",
+      "start_date": "Jan 2024",
+      "end_date": "Mar 2024",
+      "tech_stack": ["Python", "FastAPI", "Redis", "Docker"],
+      "link": "https://github.com/janedoe/task-scheduler",
+      "bullets": [
+        "Architected an asynchronous worker queue handling 500 tasks per minute using Redis message broker.",
+        "Integrated rate limiting and dead-letter queues to prevent cascading task failures during high load.",
+        "Packaged services into multi-container Docker Compose environments for local development and integration testing."
+      ]
+    },
+    {
+      "name": "Campus Placement Portal",
+      "role": "Full-Stack Developer",
+      "start_date": "Aug 2023",
+      "end_date": "Nov 2023",
+      "tech_stack": ["React", "Node.js", "PostgreSQL", "Express"],
+      "link": "https://github.com/janedoe/placement-portal",
+      "bullets": [
+        "Developed full-stack web application utilized by 850 students and 40 recruiters during campus placement season.",
+        "Designed relational database schema in PostgreSQL with 14 tables and role-based access control.",
+        "Implemented resume filtering feature enabling recruiters to search candidates by 12 distinct criteria."
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Cloud Practitioner",
+      "issuer": "Amazon Web Services",
+      "date": "2024",
+      "url": "https://aws.amazon.com/verification"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Hackathon Winner - Smart Campus Hack 2023",
+      "description": "Secured 1st place out of 65 teams for developing an automated lab equipment reservation system.",
+      "date": "2023"
+    },
+    {
+      "title": "Academic Excellence Award",
+      "description": "Top 5% rank in Computer Science department during 3rd year.",
+      "date": "2024"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Environment variables and secrets
+.env
+.env*.local
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Personal data and generated resumes
+data/*.json
+!data/master_resume.example.json
+!data/job_preferences.example.json
+!data/.gitkeep
+data/*.db
+data/*.sqlite
+data/tailored_resumes/
+output/
+*.pdf
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

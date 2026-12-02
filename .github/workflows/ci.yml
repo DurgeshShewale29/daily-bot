@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  unit-tests:
+    # Free on public repositories and within the free minutes on private ones.
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # Runs without data/master_resume.json (it is gitignored). The tests use the
+      # committed data/master_resume.example.json, see tests/support.py.
+      - name: Run unit tests
+        run: python -m unittest discover tests -v

@@ -1,0 +1,27 @@
+Job Title: Graduate Software Engineer / Fresher Full-Stack Developer
+Company: Apex Innovations
+Location: Bengaluru, India (Hybrid)
+Experience: 0-1 years (B.Tech / B.E. in Computer Science or related branch)
+
+About the Role:
+We are looking for an enthusiastic Graduate Software Engineer to join our product engineering team. You will build and maintain full-stack web applications, design RESTful APIs, and contribute to database design and automated testing workflows.
+
+Key Responsibilities:
+- Build scalable backend services and REST APIs using Python (FastAPI or Django).
+- Develop user interfaces using modern JavaScript and React.
+- Design and optimize relational databases using PostgreSQL.
+- Implement caching and asynchronous background tasks with Redis.
+- Containerize services using Docker and configure automated CI/CD workflows using GitHub Actions.
+- Write unit and integration tests to maintain high code quality and test coverage.
+
+Required Qualifications:
+- B.Tech or B.E. in Computer Science, Information Technology, or relevant discipline.
+- Strong fundamentals in Data Structures, Algorithms, and Object-Oriented Programming.
+- Proficiency in Python, JavaScript, and SQL.
+- Hands-on experience with FastAPI or React through projects or internships.
+- Working knowledge of Git, Linux environments, and Docker.
+
+Good to Have:
+- Familiarity with cloud services (AWS EC2, S3).
+- Exposure to message streaming systems like Apache Kafka.
+- Understanding of Kubernetes and container orchestration.
